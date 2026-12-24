@@ -8,4 +8,4 @@ The site itself runs on Cloudflare Pages at the `www` address. Cloudflare can on
 - `404.html` handles every other path.
 - `CNAME` names the domain. Do not remove it.
 
-No dependencies and no build step. When the domain's DNS moves to Cloudflare, delete this repo.
+No dependencies and no build step. Keep this repo for as long as any DNS record points the domain at GitHub Pages.
